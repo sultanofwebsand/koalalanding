@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Pinsent Masons saved over £40,000 with Foleon</title>
+  <meta name="description" content="Read the Pinsent Masons case study to see how the law firm used Foleon to create on-brand content across its offices and saved over £40,000 in agency fees.">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #17263b;
+      background: #f4f7fc;
+      --blue: #174faf;
+      --ink: #12233e;
+      --muted: #455570;
+      --line: #dbe4f2;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; font-size: 1rem; line-height: 1.6; }
+    a { color: var(--blue); text-underline-offset: .15em; }
+    :focus-visible { outline: 3px solid #1d62cf; outline-offset: 4px; }
+    img { display: block; max-width: 100%; }
+    h1, h2, p, blockquote { margin-top: 0; }
+    h1, h2 { color: var(--ink); line-height: 1.12; }
+    button { cursor: pointer; font: inherit; }
+    .wrap { width: min(100% - 3rem, 73rem); margin-inline: auto; }
+    .brand-bar { background: #fff; border-bottom: 1px solid var(--line); }
+    .brands {
+      display: flex;
+      align-items: center;
+      gap: clamp(1rem, 3vw, 2.5rem);
+      min-height: 5rem;
+      padding-block: .9rem;
+    }
+    .brands a + a { border-left: 1px solid var(--line); padding-left: clamp(1rem, 3vw, 2.5rem); }
+    .brands img { width: clamp(6rem, 16vw, 10.5rem); height: auto; }
+    .brands a + a img { width: clamp(5rem, 12vw, 7.5rem); }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      align-items: start;
+      gap: clamp(1.5rem, 4vw, 4rem);
+      padding-block: clamp(2rem, 5.5vw, 5rem);
+    }
+    .eyebrow {
+      color: var(--blue);
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: .85rem;
+    }
+    h1 {
+      font-size: clamp(2.3rem, 4.8vw, 4.25rem);
+      letter-spacing: -.052em;
+      margin-bottom: 1rem;
+    }
+    h1 strong { color: var(--blue); }
+    .intro { color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); margin-bottom: 1.4rem; }
+    .button {
+      display: inline-block;
+      background: var(--blue);
+      border: 1px solid var(--blue);
+      border-radius: .45rem;
+      color: #fff;
+      font-weight: 700;
+      padding: .6rem 1rem;
+      text-decoration: none;
+    }
+    .button:hover { background: #123f90; }
+    .case-image { width: 100%; height: auto; margin-block: 1.75rem 2rem; border-radius: .8rem; }
+    .story h2 { font-size: 1.6rem; margin-bottom: .8rem; }
+    .outcomes { padding-left: 1.2rem; margin: 0 0 1.5rem; }
+    .outcomes li + li { margin-top: .6rem; }
+    .outcomes li::marker { color: var(--blue); }
+    blockquote {
+      margin: 1.6rem 0 0;
+      border-left: .2rem solid var(--blue);
+      padding-left: 1rem;
+      color: var(--muted);
+    }
+    blockquote p { margin-bottom: .35rem; }
+    blockquote footer { font-size: .9rem; font-weight: 700; }
+    .form-card {
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: .9rem;
+      background: #fff;
+      padding: clamp(1rem, 2.5vw, 1.65rem);
+      box-shadow: 0 .6rem 2rem #1a457412;
+      scroll-margin-top: 1.25rem;
+    }
+    .form-card h2 { font-size: clamp(1.55rem, 3vw, 2rem); margin-bottom: .5rem; }
+    .form-card p { color: var(--muted); margin-bottom: .3rem; }
+    .form-card iframe { display: block; width: 100%; height: 1080px; border: 0; }
+    .form-card .form-fallback { margin: .75rem 0 0; font-size: .9rem; }
+    .site-footer { background: #fff; border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem 1.15rem; padding-block: 1.35rem; font-size: .9rem; }
+    .text-button { padding: 0; border: 0; background: transparent; color: var(--blue); text-decoration: underline; text-underline-offset: .15em; }
+    .cookie-panel {
+      position: fixed;
+      inset: auto 1rem 1rem;
+      z-index: 2;
+      max-width: 34rem;
+      margin-inline: auto;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: .75rem;
+      padding: 1rem;
+      box-shadow: 0 .5rem 2rem #17263b30;
+    }
+    .cookie-panel h2 { margin-bottom: .4rem; font-size: 1.15rem; }
+    .cookie-panel p { margin-bottom: .65rem; }
+    .cookie-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+    .cookie-actions .button { font-size: .9rem; padding-inline: .75rem; }
+    .button-secondary { color: var(--blue); background: #fff; }
+    .button-secondary:hover { background: #edf4ff; }
+
+    @media (max-width: 52rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .layout { grid-template-columns: minmax(0, 1fr); }
+      .story { grid-row: 3; }
+    }
+
+    @media (min-width: 52.001rem) {
+      .layout { grid-template-rows: auto 1fr; row-gap: 0; }
+      .form-card { grid-column: 2; grid-row: 1 / 3; }
+      .story { grid-column: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header class="brand-bar">
+    <nav class="wrap brands" aria-label="Campaign partners">
+      <a href="https://www.legaltech-talk.com/">
+        <img src="https://36343baa83.sdkmedia.net/pub/k4k4/pkoc5yl3/9vc/98t/1zr/Legal%20Tech%20Talk%20logo.jpg" alt="LegalTechTalk" width="1200" height="400">
+      </a>
+      <a href="https://www.foleon.com/">
+        <img src="https://36343baa83.sdkmedia.net/pub/k4k4/pkoc5yl3/lyl/ewb/jfn/Logo_Foleon.png" alt="Foleon" width="1920" height="505">
+      </a>
+    </nav>
+  </header>
+
+  <main class="wrap layout">
+    <section aria-labelledby="page-title">
+      <p class="eyebrow">Foleon case study</p>
+      <h1 id="page-title">How Pinsent Masons saved <strong>over £40,000</strong> with Foleon</h1>
+      <p class="intro">See how a law firm with 3,800 employees across 28 locations gave its teams the tools to create engaging content while keeping its brand consistent worldwide.</p>
+      <a class="button" href="#get-the-case-study">Get the case study</a>
+    </section>
+
+    <section class="form-card" id="get-the-case-study" tabindex="-1" aria-labelledby="form-title">
+      <h2 id="form-title">Request the case study</h2>
+      <p>Complete the form to access the report.</p>
+      <iframe id="JotFormIFrame-263344246535054"
+        title="Foleon case study request form"
+        src="https://eu.jotform.com/263344246535054"></iframe>
+      <p class="form-fallback"><a href="https://eu.jotform.com/263344246535054">Open the form directly</a></p>
+    </section>
+
+    <section class="story" aria-labelledby="story-title">
+      <img class="case-image" src="https://36343baa83.sdkmedia.net/pub/k4k4/pkoc5yl3/2zw/ae3/ra4/pinsent_masons_success_story_1_1.b70b46b3cd60.webp" alt="" width="1920" height="1490">
+      <h2 id="story-title">What changed at Pinsent Masons</h2>
+      <ul class="outcomes">
+        <li><strong>More consistent branding.</strong> Seven workspaces helped teams across regions create content within a shared brand framework.</li>
+        <li><strong>Easier collaboration.</strong> Employees could review documents, share expertise and give feedback directly in Foleon.</li>
+        <li><strong>Faster content production.</strong> Reusable templates and Brand Kits helped the firm create 390 documents in seven months.</li>
+        <li><strong>Lower agency costs.</strong> The firm saved over £40,000 in agency fees by producing its responsible business and ESG report in-house.</li>
+      </ul>
+      <blockquote>
+        <p>“Foleon provides all the required criteria that a Legal business needs for a safe, secure, and risk-free approach to creating consistently beautiful and engaging documents.”</p>
+        <footer>Peter Aitchison, Senior Brand &amp; Marketing Executive</footer>
+      </blockquote>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 <a href="https://www.koalab2b.com/">Koala B2B</a></span>
+      <a href="https://www.koalab2b.com/privacy.html">Privacy policy</a>
+      <button class="text-button" id="cookie-settings" type="button" aria-controls="cookie-panel" aria-expanded="false" hidden>Cookie settings</button>
+    </div>
+  </footer>
+
+  <section id="cookie-panel" class="cookie-panel" aria-labelledby="cookie-title" hidden>
+    <h2 id="cookie-title" tabindex="-1">Analytics cookies</h2>
+    <p>We use analytics cookies to understand how visitors use this page. See the <a href="https://www.koalab2b.com/privacy.html">Koala B2B privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="button" id="accept-analytics" type="button">Accept analytics</button>
+      <button class="button button-secondary" id="decline-analytics" type="button">Decline analytics</button>
+    </div>
+  </section>
+
+  <script src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+  <script>
+    if (typeof window.jotformEmbedHandler === 'function') {
+      window.jotformEmbedHandler('#JotFormIFrame-263344246535054', 'https://eu.jotform.com/');
+    }
+  </script>
+
+  <script>
+    (() => {
+      const ga4Id = 'G-KFSV5012B1';
+      const gtmId = 'GTM-M4HMMKN3';
+      const preferenceKey = 'koala-landing-analytics';
+      const panel = document.getElementById('cookie-panel');
+      const settings = document.getElementById('cookie-settings');
+      const title = document.getElementById('cookie-title');
+      let analyticsStarted = false;
+      let openedFromSettings = false;
+      let preference;
+
+      try {
+        preference = localStorage.getItem(preferenceKey);
+      } catch {
+        // Analytics choices still work for the current page without local storage.
+      }
+
+      function loadScript(path, id) {
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/' + path + '?id=' + id;
+        document.head.appendChild(script);
+      }
+
+      function startAnalytics() {
+        if (analyticsStarted) return;
+        analyticsStarted = true;
+        window['ga-disable-' + ga4Id] = false;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag('js', new Date());
+        // The published Koala container currently has no GA4 tags.
+        window.gtag('config', ga4Id);
+        window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+        loadScript('gtag/js', ga4Id);
+        loadScript('gtm.js', gtmId);
+      }
+
+      function removeAnalyticsCookies() {
+        const names = ['_ga', '_ga_' + ga4Id.slice(2)];
+        const domain = location.hostname;
+        for (const name of names) {
+          document.cookie = name + '=; Max-Age=0; Path=/';
+          document.cookie = name + '=; Max-Age=0; Path=/; Domain=' + domain;
+        }
+      }
+
+      function savePreference(value) {
+        let persisted = false;
+        try {
+          localStorage.setItem(preferenceKey, value);
+          persisted = true;
+        } catch {
+          // Keep the current preference in memory until the visitor leaves the page.
+        }
+        panel.hidden = true;
+        settings.setAttribute('aria-expanded', 'false');
+        if (openedFromSettings) settings.focus();
+
+        if (value === 'accepted') {
+          startAnalytics();
+        } else if (analyticsStarted) {
+          window['ga-disable-' + ga4Id] = true;
+          removeAnalyticsCookies();
+          if (persisted) location.reload();
+        }
+      }
+
+      settings.hidden = false;
+      settings.addEventListener('click', () => {
+        openedFromSettings = true;
+        panel.hidden = false;
+        settings.setAttribute('aria-expanded', 'true');
+        title.focus();
+      });
+      document.getElementById('accept-analytics').addEventListener('click', () => savePreference('accepted'));
+      document.getElementById('decline-analytics').addEventListener('click', () => savePreference('declined'));
+
+      if (preference === 'accepted') startAnalytics();
+      else if (preference !== 'declined') panel.hidden = false;
+    })();
+  </script>
+</body>
+</html>
