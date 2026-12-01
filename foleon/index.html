@@ -53,12 +53,14 @@
       margin-bottom: .85rem;
     }
     h1 {
-      font-size: clamp(2.3rem, 4.8vw, 4.25rem);
-      letter-spacing: -.052em;
+      font-size: clamp(2.125rem, 4.25vw, 3.625rem);
+      font-weight: 700;
+      letter-spacing: -.035em;
+      text-wrap: balance;
       margin-bottom: 1rem;
     }
-    h1 strong { color: var(--blue); }
-    .intro { color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); margin-bottom: 1.4rem; }
+    h1 strong { color: var(--blue); font-weight: inherit; }
+    .intro { color: var(--muted); font-size: 1.3125rem; line-height: 1.5; margin-bottom: 0; }
     .button {
       display: inline-block;
       background: var(--blue);
@@ -70,19 +72,20 @@
       text-decoration: none;
     }
     .button:hover { background: #123f90; }
-    .case-image { width: 100%; height: auto; margin-block: 1.75rem 2rem; border-radius: .8rem; }
-    .story h2 { font-size: 1.6rem; margin-bottom: .8rem; }
-    .outcomes { padding-left: 1.2rem; margin: 0 0 1.5rem; }
+    .case-image { width: 100%; height: auto; margin-block: .75rem 2rem; border-radius: .8rem; }
+    .story h2 { font-size: 1.625rem; font-weight: 700; letter-spacing: -.015em; margin-bottom: .8rem; }
+    .story .outcomes, .story blockquote { font-size: 1.1875rem; }
+    .outcomes { padding-left: 1.2rem; margin: 0; }
     .outcomes li + li { margin-top: .6rem; }
     .outcomes li::marker { color: var(--blue); }
     blockquote {
-      margin: 1.6rem 0 0;
+      margin: 2.5rem 0 0;
       border-left: .2rem solid var(--blue);
       padding-left: 1rem;
       color: var(--muted);
     }
     blockquote p { margin-bottom: .35rem; }
-    blockquote footer { font-size: .9rem; font-weight: 700; }
+    blockquote footer { font-weight: 700; }
     .form-card {
       min-width: 0;
       border: 1px solid var(--line);
@@ -223,6 +226,7 @@ JotForm.paymentExtrasOnTheFly([{&quot;name&quot;:&quot;submit2&quot;,&quot;qid&q
 &lt;link type=&quot;text/css&quot; rel=&quot;stylesheet&quot; href=&quot;https://cdn.jotfor.ms/s/static/4f8be9bc452/css/styles/payment/payment_feature.css?4.1.10536&quot; /&gt;
 
 &lt;style&gt;
+  .jotform-form .form-all { margin-top: 8px; }
   #label_8 a, #label_9 a { color: #174faf; text-decoration: underline; }
 &lt;/style&gt;
 &lt;/head&gt;
